@@ -73,6 +73,14 @@ p-value for comparison: 1.59652417146201e-14
 
 This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
 
+## Data
+
+Initially data was pulled from 
+https://maps.geojamal.com/2024/09/indonesia-direct-download-of-shapefiles.html
+
+Original mirror is
+https://download.geofabrik.de/asia/indonesia/java/?utm_source=chatgpt.com
+
 ## Contribution
 
 Feel free to submit issues or pull requests if you find bugs or want to add new features.
